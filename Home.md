@@ -27,3 +27,7 @@ The overall goal of this project is to integrate software and hardware to allow 
 ##Systems/Software
 *  WOSPi - Weather Observation System for Rasberry Pi - www.annoyingdesigns.com/wospi
 *  WeeWX - Weather Station software - www.weewx.com
+
+##Web references of similar attempts/projects
+* WXForum with Ras-Pi weather station -  http://www.wxforum.net/index.php?topic=22428.0
+* Weather station project - http://rpiexperimenter.blogspot.com/2014/07/weather-station-coming.html
