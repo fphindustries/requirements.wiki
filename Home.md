@@ -17,3 +17,4 @@ The overall goal of this project is to integrate software and hardware to allow 
 * Monitors the [voltage](power) of the house batteries.
 * Monitors the input of the solar cells.
 * Has a leak detector for water.
+* Hooked up to a smoke detector.
