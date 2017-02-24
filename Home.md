@@ -21,11 +21,9 @@ The overall goal of this project is to integrate software and hardware to allow 
 * Hooked up to a smoke detector.
 
 # Research
-* Equipment
-*
+## Equipment
 *  Davis Instruments (weather station equipment, etc) - www.davis.com
-*
-*Systems/Software
-*
+
+##Systems/Software
 *  WOSPi - Weather Observation System for Rasberry Pi - www.annoying designs.com/wospi
 *  WeeWX - Weather Station software - www.weewx.com
