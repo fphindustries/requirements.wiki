@@ -5,7 +5,7 @@ The overall goal of this project is to integrate software and hardware to allow 
 
 # Constraints
 * Runs on a [Raspberry Pi 3](raspberry_pi).
-* Runs on an appropriate [embedded operating system](os).
+* Runs on an appropriate [embedded operating system](Operating-System).
 * Powered by 12 volt DC, supplied by the house batteries.
 * Low power draw.
 * Minimizes data sent, as cellular is expensive.
