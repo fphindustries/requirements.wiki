@@ -8,7 +8,8 @@ The overall goal of this project is to integrate software and hardware to allow 
 * Runs on an appropriate [embedded operating system](Operating-System).
 * Powered by 12 volt DC, supplied by the house batteries.
 * Low power draw.
-* Minimizes data sent, as cellular is expensive.
+* Interfaces with a cellular data connection.
+* Minimizes data sent by taking data from event sources and sending to an external site (or the cloud) that will be used to provide information to consumers.
 
 # Features
 * Monitors the [weather](weather) outside the cabin.
