@@ -25,5 +25,5 @@ The overall goal of this project is to integrate software and hardware to allow 
 *  Davis Instruments (weather station equipment, etc) - www.davis.com
 
 ##Systems/Software
-*  WOSPi - Weather Observation System for Rasberry Pi - www.annoying designs.com/wospi
+*  WOSPi - Weather Observation System for Rasberry Pi - www.annoyingdesigns.com/wospi
 *  WeeWX - Weather Station software - www.weewx.com
