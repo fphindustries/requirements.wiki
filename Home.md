@@ -5,14 +5,15 @@ The overall goal of this project is to integrate software and hardware to allow 
 
 # Constraints
 * Runs on a [Raspberry Pi 3](raspberry_pi).
+* Runs on an appropriate [embedded operating system](os).
 * Powered by 12 volt DC, supplied by the house batteries.
 * Low power draw.
 * Minimizes data sent, as cellular is expensive.
 
 # Features
-* Monitors the weather outside the cabin.
+* Monitors the [weather](weather) outside the cabin.
 * Monitors the temperature/humidity inside the cabin.
-* Provides snapshots of movement logged by webcams, plus occasional pictures on a timer.
-* Monitors the voltage of the house batteries.
+* Provides snapshots of movement logged by [webcams](webcam), plus occasional pictures on a timer.
+* Monitors the [voltage](power) of the house batteries.
 * Monitors the input of the solar cells.
 * Has a leak detector for water.
