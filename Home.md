@@ -23,6 +23,10 @@ The overall goal of this project is to integrate software and hardware to allow 
 # Research
 ## Equipment
 *  Davis Instruments (weather station equipment, etc) - www.davis.com
+* ZWave - Leviton Vizia RF+
+* ZWave - Cooper Aspire RF
+* Elk M1G - security/automation panel
+* Tibbo - microcontroller
 
 ##Systems/Software
 *  WOSPi - Weather Observation System for Rasberry Pi - www.annoyingdesigns.com/wospi
