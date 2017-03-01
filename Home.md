@@ -37,3 +37,4 @@ The overall goal of this project is to integrate software and hardware to allow 
 * Weather station project - http://rpiexperimenter.blogspot.com/2014/07/weather-station-coming.html
 * WXForum discussion about system options - http://www.wxforum.net/index.php?topic=27759.0
 * Davis Vantage Pro 2 on Linux - http://www.joejaworski.com/weather/
+* WXForum with Ras-Pi to Davis - http://www.wxforum.net/index.php?topic=30441.0
