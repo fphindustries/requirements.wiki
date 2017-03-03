@@ -14,3 +14,4 @@ Parts for prototyping/testing (will be used in future steps)
 ## Phase 1
 * [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/)
 * [Adafruit Sensiron SHT31-D Temperature & Humidity Sensor Breakout Tutorials](http://www.adafruit.com/products/2857#tutorials)
+* [Python SDK for Azure IoT](https://github.com/Azure/azure-iot-sdk-python)
