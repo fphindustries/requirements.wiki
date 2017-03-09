@@ -20,6 +20,8 @@ The overall goal of this project is to integrate software and hardware to allow 
 * Has a leak detector for water.
 * Hooked up to a smoke detector.
 
+# Architecture Design Decisions
+
 # Reference Design
 [List](reference_design) of hardware and software for reference build.
 
