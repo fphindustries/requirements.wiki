@@ -21,8 +21,9 @@ The overall goal of this project is to integrate software and hardware to allow 
 * Hooked up to a smoke detector.
 
 # Architecture Design Decisions
-* From PI - Poll sensors for data once per hour.
-* Upload data polled by PI to website.
+* Configure PI with sensor polling interval and cell use interval
+* Initially, From PI - Poll sensors for data once per hour.
+* Initially, Once data polled by PI, upload to website.
 
 # Reference Design
 [List](reference_design) of hardware and software for reference build.
