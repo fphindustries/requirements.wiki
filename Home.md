@@ -26,8 +26,8 @@ The overall goal of this project is to integrate software and hardware to allow 
 * Initially, Once data polled by PI, upload to website.
 
 # Software Components
-* [Raspberry Pi Daemon](cabinpython)
-* [Azure App Service](cabinpiweb)
+* [Raspberry Pi Daemon](python-daemon)
+* [Azure App Service](web-application)
 
 # Reference Design
 [List](reference_design) of hardware and software for reference build.
