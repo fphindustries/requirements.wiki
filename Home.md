@@ -51,3 +51,4 @@ The overall goal of this project is to integrate software and hardware to allow 
 * Davis Vantage Pro 2 on Linux - http://www.joejaworski.com/weather/
 * WXForum with Ras-Pi to Davis - http://www.wxforum.net/index.php?topic=30441.0
 * PrivateEyePi (home security/automation systems website) - https://sites.google.com/site/gadjetnut/home
+* Security System with Motion Detection / Camera - https://www.hackster.io/FutureSharks/raspberry-pi-security-system-with-motion-detection-camera-bed172
